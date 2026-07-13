@@ -1,5 +1,6 @@
 import "./navbar.css";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   FaFacebookSquare,
   FaInstagramSquare,
@@ -25,24 +26,24 @@ const Navbar = () => {
         <div className={showMenu ? "menu_links active" : "menu_links"}>
           <ul>
             <li>
-              <a href="#" onClick={() => setShowMenu(false)}>
+              <Link to="/" onClick={() => setShowMenu(false)}>
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" onClick={() => setShowMenu(false)}>
+              <Link to="/about" onClick={() => setShowMenu(false)}>
                 About
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" onClick={() => setShowMenu(false)}>
+              <Link to="/services" onClick={() => setShowMenu(false)}>
                 Services
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" onClick={() => setShowMenu(false)}>
+              <Link to="/contact" onClick={() => setShowMenu(false)}>
                 Contact
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -79,10 +80,7 @@ const Navbar = () => {
         </div>
       </nav>
 
-      <section className="hero_section">
-        <p>Welcome To</p>
-        <h1>Syed Enterprises</h1>
-      </section>
+    
     </>
   );
 };
